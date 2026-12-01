@@ -28,11 +28,11 @@ FresnIA es un asistente virtual de WhatsApp para los vecinos de Fresno de Torote
 
 ## 3. Inteligencia artificial
 
-Conforme al Reglamento (UE) 2024/1689 de Inteligencia Artificial, te informamos de que **al escribir a FresnIA hablas con un sistema de inteligencia artificial, no con una persona.** Las respuestas las genera el modelo Gemini de Google, que funciona en **Google Cloud (Vertex AI) dentro de la Unión Europea**.
+Conforme al Reglamento (UE) 2024/1689 de Inteligencia Artificial, te informamos de que **al escribir a FresnIA hablas con un sistema de inteligencia artificial, no con una persona.** Las respuestas las genera un modelo de inteligencia artificial de Google, que funciona en **Google Cloud (Vertex AI) dentro de la Unión Europea**.
 
-Si envías una **nota de voz**, Gemini la **transcribe a texto** en Google Cloud (Vertex AI), dentro de la Unión Europea, y el asistente te responde a partir de esa transcripción, igual que a un mensaje escrito.
+Si envías una **nota de voz**, ese mismo modelo la **transcribe a texto** en Google Cloud (Vertex AI), dentro de la Unión Europea, y el asistente te responde a partir de esa transcripción, igual que a un mensaje escrito.
 
-Si pides las novedades del pueblo **en audio**, te las lee una **voz sintética generada por inteligencia artificial** (Azure AI Speech, de Microsoft), no una persona. El resumen lo escribe Gemini a partir de lo que publica el Ayuntamiento.
+Si pides las novedades del pueblo **en audio**, te las lee una **voz sintética generada por inteligencia artificial** (Azure AI Speech, de Microsoft), no una persona. El resumen lo escribe ese modelo de inteligencia artificial a partir de lo que publica el Ayuntamiento.
 
 Si preguntas **qué dice la ley** sobre algo de tu vida cotidiana, la inteligencia artificial **busca en internet** qué normas lo regulan. Usa un servicio de búsqueda web de Google Cloud para empresas que, según la documentación de Google, **no guarda ni registra** lo que se busca. Al buscador solo le llega **tu pregunta reformulada**: sin tu número, sin el resto de la conversación y sin los teléfonos, correos, DNI o IBAN que hayas escrito. Después, FresnIA **comprueba cada norma en el BOE o en el Boletín Oficial de la Comunidad de Madrid** y solo cita el texto oficial vigente.
 
