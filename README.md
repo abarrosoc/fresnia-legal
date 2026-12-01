@@ -1,6 +1,6 @@
 # FresnIA · Aviso legal, condiciones de uso y política de privacidad
 
-**Última actualización:** 25 de noviembre de 2026
+**Última actualización:** 1 de diciembre de 2026
 
 FresnIA es un asistente virtual de WhatsApp para los vecinos de Fresno de Torote y Serracines. Es un **proyecto vecinal, gratuito, sin ánimo de lucro e independiente**: **no es un servicio del Ayuntamiento de Fresno de Torote** ni de ninguna administración, que no lo patrocinan ni lo supervisan.
 
@@ -17,6 +17,7 @@ FresnIA es un asistente virtual de WhatsApp para los vecinos de Fresno de Torote
 
 - **Responde una inteligencia artificial.** Las respuestas se generan automáticamente a partir de la información pública indicada en el apartado 9. Son **orientativas**, pueden contener errores u omisiones y **no tienen validez administrativa ni jurídica**.
 - **Comprueba lo importante en la fuente oficial:** plazos, tributos, trámites, licencias y normativa urbanística, siempre con el Ayuntamiento; horarios de autobús, con el Consorcio de Transportes (012); farmacias, con el Colegio de Farmacéuticos.
+- **Preguntas sobre leyes:** FresnIA busca qué normas regulan tu pregunta y cita su texto oficial vigente (BOE o Boletín Oficial de la Comunidad de Madrid), con el artículo y la fecha. Es **información general, no asesoramiento jurídico**: no valora tu caso concreto. Si no puede comprobar la norma en la fuente oficial, te lo dice en lugar de responder.
 - **No es un servicio de emergencias** ni sustituye a un médico, abogado o técnico. **En una emergencia, llama al 112.**
 - **Edad mínima:** debes tener **14 años o más** para usarlo.
 - **Uso responsable:** no lo uses para enviar spam, contenidos ilícitos u ofensivos, ni para intentar dañar el servicio. Para que llegue a todos, hay un límite de mensajes por persona y hora o día; si se supera, el servicio se pausa un tiempo para ese número.
@@ -27,11 +28,13 @@ FresnIA es un asistente virtual de WhatsApp para los vecinos de Fresno de Torote
 
 ## 3. Inteligencia artificial
 
-Conforme al Reglamento (UE) 2024/1689 de Inteligencia Artificial, te informamos de que **al escribir a FresnIA hablas con un sistema de inteligencia artificial, no con una persona.** Las respuestas las genera el modelo Gemini de Google, que funciona en **Google Cloud (Vertex AI) dentro de la Unión Europea**.
+Conforme al Reglamento (UE) 2024/1689 de Inteligencia Artificial, te informamos de que **al escribir a FresnIA hablas con un sistema de inteligencia artificial, no con una persona.** Las respuestas las genera un modelo de inteligencia artificial de Google, que funciona en **Google Cloud (Vertex AI) dentro de la Unión Europea**.
 
-Si envías una **nota de voz**, Gemini la **transcribe a texto** en Google Cloud (Vertex AI), dentro de la Unión Europea, y el asistente te responde a partir de esa transcripción, igual que a un mensaje escrito.
+Si envías una **nota de voz**, ese mismo modelo la **transcribe a texto** en Google Cloud (Vertex AI), dentro de la Unión Europea, y el asistente te responde a partir de esa transcripción, igual que a un mensaje escrito.
 
-Si pides las novedades del pueblo **en audio**, te las lee una **voz sintética generada por inteligencia artificial** (Azure AI Speech, de Microsoft), no una persona. El resumen lo escribe Gemini a partir de lo que publica el Ayuntamiento.
+Si pides las novedades del pueblo **en audio**, te las lee una **voz sintética generada por inteligencia artificial** (Azure AI Speech, de Microsoft), no una persona. El resumen lo escribe ese modelo de inteligencia artificial a partir de lo que publica el Ayuntamiento.
+
+Si preguntas **qué dice la ley** sobre algo de tu vida cotidiana, la inteligencia artificial **busca en internet** qué normas lo regulan. Usa un servicio de búsqueda web de Google Cloud para empresas que, según la documentación de Google, **no guarda ni registra** lo que se busca. Al buscador solo le llega **tu pregunta reformulada**: sin tu número, sin el resto de la conversación y sin los teléfonos, correos, DNI o IBAN que hayas escrito. Después, FresnIA **comprueba cada norma en el BOE o en el Boletín Oficial de la Comunidad de Madrid** y solo cita el texto oficial vigente.
 
 FresnIA **no toma decisiones automatizadas** que produzcan efectos jurídicos sobre ti ni te afecten de forma significativa, y **no elabora perfiles.**
 
@@ -93,6 +96,8 @@ Para funcionar, FresnIA usa estos proveedores, que actúan **por cuenta del resp
 | **Microsoft Ireland** (Azure) | Servidor donde funciona el asistente, en **España (Spain Central)** | Número y mensajes |
 | **Upstash, Inc.** | Base de datos de las conversaciones, en **EE. UU. (California)** | Un código en lugar de tu número, el historial y el contexto |
 | **Google Cloud EMEA Limited** (Vertex AI) | Transcribir tus notas de voz, generar las respuestas y preparar tu pregunta para el buscador, en la **Unión Europea** | Texto de la conversación y el audio de tus notas de voz, **sin tu número** |
+| **Google Cloud** (búsqueda web de Vertex AI para empresas) | En las preguntas sobre leyes, buscar en internet qué normas las regulan. Según su documentación, **no guarda ni registra** lo que se busca | Solo **tu pregunta reformulada**, sin tu número, sin el resto de la conversación y sin teléfonos, correos, DNI ni IBAN |
+| **Agencia Estatal Boletín Oficial del Estado** y **Comunidad de Madrid** (BOCM) | Consultar el texto oficial de las normas | **Ningún dato tuyo**: solo el número o el título de la norma |
 | **Microsoft** (Azure AI Speech) | Poner voz al resumen de novedades del pueblo, en **EE. UU.** | **Ningún dato tuyo**: solo el texto del resumen, hecho con información pública |
 | **Pinecone Systems, Inc.** | Buscador de la información municipal, en **EE. UU. (Virginia)** | Una representación numérica de tu pregunta, sin tu número |
 | **Google** (Google Maps) | Buscar comercios y lugares | Solo el nombre del sitio buscado |
@@ -100,6 +105,7 @@ Para funcionar, FresnIA usa estos proveedores, que actúan **por cuenta del resp
 Varios de estos proveedores tratan datos **fuera del Espacio Económico Europeo, en EE. UU.** Esas transferencias internacionales están amparadas así:
 - **Upstash, Meta y Google (Google Maps):** están adheridos al **Marco de Privacidad de Datos UE-EE. UU.** (decisión de adecuación de la Comisión Europea de 10 de julio de 2023).
 - **Las respuestas** ya no salen del Espacio Económico Europeo: Google Cloud las genera en la Unión Europea.
+- **La búsqueda web de las preguntas sobre leyes:** la documentación de Google no indica en qué país se realiza, así que puede hacerse fuera del Espacio Económico Europeo. En ese caso, Google LLC está adherida al **Marco de Privacidad de Datos UE-EE. UU.** Lo concretaremos aquí en cuanto Google confirme dónde se realiza.
 - **Pinecone:** su contrato de tratamiento de datos incluye las **cláusulas contractuales tipo** aprobadas por la Comisión Europea (Decisión 2021/914).
 
 No se comunican datos a nadie más, salvo obligación legal.
@@ -127,6 +133,7 @@ FresnIA resume información pública de estas fuentes. **Ninguna de ellas patroc
 - **Farmacias:** Colegio Oficial de Farmacéuticos de Madrid y un calendario previsto de guardias de la zona, que **no es oficial**.
 - **Tiempo y avisos:** AEMET/MeteoAlarm y datos meteorológicos de [Open-Meteo.com](https://open-meteo.com/), con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Comercios y lugares:** Google Maps.
+- **Leyes y normas:** legislación consolidada del **Boletín Oficial del Estado** (fuente: Agencia Estatal Boletín Oficial del Estado, datos abiertos) y disposiciones del **Boletín Oficial de la Comunidad de Madrid**, consultadas en el momento de cada pregunta.
 
 Si eres titular de algún contenido o detectas un error que te afecta, escríbenos a **legalfresnia@gmail.com** y lo corregiremos o retiraremos.
 
