@@ -1,6 +1,6 @@
 # FresnIA · Aviso legal, condiciones de uso y política de privacidad
 
-**Última actualización:** 25 de noviembre de 2026
+**Última actualización:** 2 de diciembre de 2026
 
 FresnIA es un asistente virtual de WhatsApp para los vecinos de Fresno de Torote y Serracines. Es un **proyecto vecinal, gratuito, sin ánimo de lucro e independiente**: **no es un servicio del Ayuntamiento de Fresno de Torote** ni de ninguna administración, que no lo patrocinan ni lo supervisan.
 
@@ -43,6 +43,7 @@ FresnIA **no toma decisiones automatizadas** que produzcan efectos jurídicos so
 - Los **mensajes de texto** que envías (también las opciones que pulses en un botón o una lista), la **transcripción de tus notas de voz**, las respuestas del asistente y su fecha y hora.
 - El **contexto de la conversación en curso**: por ejemplo, la parada o el destino del autobús por el que preguntas, para que no tengas que repetirlo.
 - **Contadores** del número de mensajes, para el límite de uso.
+- **Tu parada habitual de autobús, solo si nos pides que la recordemos.** Cuando preguntas dos veces desde la misma parada, el asistente te ofrece recordarla para no tener que preguntarte cada vez desde dónde sales; para eso cuenta desde qué parada preguntas. Solo la guarda si contestas que sí.
 
 Además:
 - **No pedimos tu nombre.** WhatsApp nos envía tu nombre de perfil, pero no se guarda.
@@ -59,6 +60,7 @@ Además:
 |---|---|
 | Responder a tus preguntas y mantener el contexto de la conversación | Prestación del servicio que solicitas al escribir (art. 6.1.b) |
 | Darte la bienvenida e informarte una sola vez | Prestación del servicio (art. 6.1.b) |
+| Recordar tu parada habitual de autobús, si nos lo pides | Tu consentimiento (art. 6.1.a), que puedes retirar en cualquier momento escribiendo **olvida mi parada** |
 | Seguridad, límite de uso y evitar abusos; resolver fallos técnicos y mejorar el servicio | Interés legítimo en que el servicio funcione, sea seguro y mejore (art. 6.1.f) |
 | Atender el ejercicio de tus derechos | Obligación legal (art. 6.1.c) |
 
@@ -72,12 +74,13 @@ Tus datos **no se usan para publicidad, no se venden ni se ceden**, y **no se us
 |---|---|
 | Historial de la conversación (con la transcripción de tus notas de voz) | **7 días** desde tu último mensaje; se borra solo |
 | Audio de tus notas de voz | **No se guarda**: solo se usa en el momento para transcribirlo |
-| Contexto de la conversación (parada, destino…) | **7 días** desde tu último mensaje |
+| Contexto de la conversación (parada, destino…), y desde qué parada preguntas, para ofrecerte recordarla | **7 días** desde tu último mensaje |
+| Tu parada habitual, si nos pediste que la recordáramos | **1 año** desde la última vez que se usa; la borras al momento con **olvida mi parada** |
 | Registro de que ya recibiste el mensaje de bienvenida | **1 año** desde tu último mensaje |
 | Contadores del límite de uso | **1 hora** y **24 horas** |
 | Registros técnicos del servidor, con una copia de tus mensajes, para resolver fallos y mejorar el servicio | **30 días**; no guardan tu número, solo un código que no permite saber cuál es, y se quitan los teléfonos, correos, DNI e IBAN que escribas |
 
-Con **BORRAR DATOS** se eliminan **al momento** tu historial, el contexto y el registro de bienvenida, y el asistente te confirma si se ha hecho. Los registros técnicos se borran solos en el plazo indicado.
+Con **BORRAR DATOS** se eliminan **al momento** tu historial, el contexto, el registro de bienvenida y tu parada habitual, y el asistente te confirma si se ha hecho. Los registros técnicos se borran solos en el plazo indicado.
 
 Google Cloud, que transcribe las notas de voz y genera las respuestas, las trata **solo para dar el servicio**, según su contrato de tratamiento de datos, y **no las usa para entrenar sus modelos**. Puede conservarlas un tiempo limitado por motivos técnicos o de seguridad, según sus condiciones.
 
@@ -91,7 +94,7 @@ Para funcionar, FresnIA usa estos proveedores, que actúan **por cuenta del resp
 |---|---|---|
 | **Meta Platforms Ireland** (WhatsApp Business) | Enviar y recibir los mensajes | Número y mensajes |
 | **Microsoft Ireland** (Azure) | Servidor donde funciona el asistente, en **España (Spain Central)** | Número y mensajes |
-| **Upstash, Inc.** | Base de datos de las conversaciones, en **EE. UU. (California)** | Un código en lugar de tu número, el historial y el contexto |
+| **Upstash, Inc.** | Base de datos de las conversaciones, en **EE. UU. (California)** | Un código en lugar de tu número, el historial, el contexto y tu parada habitual si nos pides recordarla |
 | **Google Cloud EMEA Limited** (Vertex AI) | Transcribir tus notas de voz, generar las respuestas y preparar tu pregunta para el buscador, en la **Unión Europea** | Texto de la conversación y el audio de tus notas de voz, **sin tu número** |
 | **Microsoft** (Azure AI Speech) | Poner voz al resumen de novedades del pueblo, en **EE. UU.** | **Ningún dato tuyo**: solo el texto del resumen, hecho con información pública |
 | **Pinecone Systems, Inc.** | Buscador de la información municipal, en **EE. UU. (Virginia)** | Una representación numérica de tu pregunta, sin tu número |
@@ -110,7 +113,7 @@ No se comunican datos a nadie más, salvo obligación legal.
 
 Puedes ejercer en cualquier momento tus derechos de **acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad**:
 
-- **Borrado inmediato:** escribe **BORRAR DATOS** en el chat.
+- **Borrado inmediato:** escribe **BORRAR DATOS** en el chat. Para borrar solo tu parada habitual, **olvida mi parada**.
 - **Cualquier otro derecho:** escribe a **legalfresnia@gmail.com** indicando tu número de teléfono. Te responderemos en un plazo máximo de un mes.
 
 Si consideras que no se han respetado tus derechos, puedes reclamar ante la **Agencia Española de Protección de Datos** ([www.aepd.es](https://www.aepd.es)).
